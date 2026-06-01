@@ -1,0 +1,27 @@
+body {
+    font-family: Inter, sans-serif;
+    background: #141218;
+    color: white
+}
+
+.title {
+    font-family: 'Playfair Display', serif
+}
+
+.modal-bg {
+    background: rgba(0, 0, 0, .75)
+}
+
+::-webkit-scrollbar {
+    width: 8px
+}
+
+::-webkit-scrollbar-thumb {
+    background: #F4A261;
+    border-radius: 99px
+}
+
+.checked {
+    text-decoration: line-through;
+    opacity: .5
+}

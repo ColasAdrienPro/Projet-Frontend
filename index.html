@@ -1,13 +1,55 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html class="dark" lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recipes Masters</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Recipe Master - L'art de cuisiner, chez vous.</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/pictures/recipesmasterslogo.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    
-    <script src="./assets/js/main.js"></script>
+
+    <header class="p-8 text-center">
+        <h1 class="title text-5xl text-orange-300">Recipe Master</h1>
+        <p class="text-zinc-400">L'art de cuisiner, chez vous.</p>
+    </header>
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 p-6">
+
+        <div onclick="openRecipe('tartiflette')"
+            class="cursor-pointer rounded-3xl overflow-hidden bg-zinc-900 hover:scale-105 transition">
+            <img class="h-72 w-full object-cover" src="https://assets.afcdn.com/recipe/20160401/38946_w600.jpg">
+            <div class="p-5">
+                <h2 class="title text-3xl">Tartiflette</h2>
+            </div>
+        </div>
+
+        <div onclick="openRecipe('tiramisu')"
+            class="cursor-pointer rounded-3xl overflow-hidden bg-zinc-900 hover:scale-105 transition">
+            <img class="h-72 w-full object-cover"
+                src="https://odelices.ouest-france.fr/images/recettes/2013/tiramisu_aux_speculoos.jpg.webp">
+            <div class="p-5">
+                <h2 class="title text-3xl">Tiramisu au Spéculoos</h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="overlay" class="hidden fixed inset-0 modal-bg z-50 flex items-center justify-center p-4"
+        onclick="outsideClose(event)">
+        <div class="bg-zinc-900 rounded-3xl w-full max-w-4xl max-h-[90vh] overflow-y-auto p-8 relative">
+            <button onclick="closePopup()" class="absolute right-5 top-5 text-2xl">✕</button>
+            <div id="recipeContent"></div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
 </body>
+
 </html>
