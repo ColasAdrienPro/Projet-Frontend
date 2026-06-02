@@ -63,23 +63,19 @@
             </div>
             <div>
               <label for="easy">Facile</label>
-              <input type="radio" name="difficulty" id="easy" />
+              <input type="radio" name="difficulty" value="facile" />
               <label for="mid">Moyen</label>
-              <input type="radio" name="difficulty" id="mid" />
+              <input type="radio" name="difficulty" value="moyen" />
               <label for="hard">Difficile</label>
-              <input type="radio" name="difficulty" id="hard" />
+              <input type="radio" name="difficulty" value="difficile" />
             </div>
             <div>
               <label for="category">Catégorie</label>
-              <input
-                type="text"
-                name="preparation-time"
-                id="preparation-time"
-              />
+              <input type="text" name="category" id="category" />
             </div>
             <div>
               <label for="image">Image</label>
-              <input type="text" name="cooking-time" id="cooking-time" />
+              <input type="text" name="image" id="image" />
             </div>
             <div>
               <label for="author">Auteur</label>
@@ -87,7 +83,7 @@
                 <option value="">Choisissez un Auteur</option>
               </select>
             </div>
-            <button>Envoyer</button>
+            <button id="send-recipe">Envoyer</button>
           </form>
         </section>
       </div>
