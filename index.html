@@ -1,13 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Recipes Masters</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
-</head>
-<body>
-    
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <head>
+      <h1>Recipes Masters</h1>
+    </head>
+    <main>
+      <div id="form">
+        <section id="users-form">
+          <h2>Ajoutez un Cuisinier</h2>
+          <form>
+            <div>
+              <label for="name">Nom</label>
+              <input type="text" name="name" id="name" />
+            </div>
+            <div>
+              <label for="firstname">Prenom</label>
+              <input type="text" name="firstname" id="firstname" />
+            </div>
+            <div>
+              <label for="age">Age</label>
+              <input type="number" name="age" id="age" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="text" name="email" id="email" />
+            </div>
+            <button id="add-user">Envoyer</button>
+          </form>
+        </section>
+        <section id="recipes-form">
+          <h2>Ajoutez une Recette</h2>
+          <form>
+            <div>
+              <label for="title">Titre</label>
+              <input type="text" name="title" id="title" />
+            </div>
+            <div>
+              <label for="ingredients">Ingredients</label>
+              <textarea name="ingredients" id="ingredients"></textarea>
+            </div>
+            <div>
+              <label for="instruction">Instruction</label>
+              <textarea name="instruction" id="instruction"></textarea>
+            </div>
+            <div>
+              <label for="preparation-time">Temps de preparation</label>
+              <input
+                type="text"
+                name="preparation-time"
+                id="preparation-time"
+              />
+            </div>
+            <div>
+              <label for="cooking-time">Temps de cuisson</label>
+              <input type="text" name="cooking-time" id="cooking-time" />
+            </div>
+            <div>
+              <label for="easy">Facile</label>
+              <input type="radio" name="difficulty" id="easy" />
+              <label for="mid">Moyen</label>
+              <input type="radio" name="difficulty" id="mid" />
+              <label for="hard">Difficile</label>
+              <input type="radio" name="difficulty" id="hard" />
+            </div>
+            <div>
+              <label for="category">Catégorie</label>
+              <input
+                type="text"
+                name="preparation-time"
+                id="preparation-time"
+              />
+            </div>
+            <div>
+              <label for="image">Image</label>
+              <input type="text" name="cooking-time" id="cooking-time" />
+            </div>
+            <div>
+              <label for="author">Auteur</label>
+              <select name="author" id="author">
+                <option value="">Choisissez un Auteur</option>
+              </select>
+            </div>
+            <button>Envoyer</button>
+          </form>
+        </section>
+      </div>
+    </main>
     <script src="./assets/js/main.js"></script>
-</body>
+  </body>
 </html>
